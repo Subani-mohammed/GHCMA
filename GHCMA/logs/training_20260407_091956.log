@@ -1,0 +1,71 @@
+2026-04-07 09:19:56,727 | INFO | Logging to: logs/training_20260407_091956.log
+2026-04-07 09:19:56,732 | INFO | ✓ Seeds set to 42
+2026-04-07 09:19:56,732 | INFO | 
+================================================================================
+2026-04-07 09:19:56,732 | INFO | PHASE 1: DATA DISCOVERY & SUBJECT-WISE SPLIT
+2026-04-07 09:19:56,732 | INFO | ================================================================================
+2026-04-07 09:19:56,739 | INFO | Found 4531 label files
+2026-04-07 09:19:56,742 | INFO | Total trials: 4531, Total subjects: 72
+2026-04-07 09:19:56,742 | INFO | ✓ Subject-wise split validation PASSED
+2026-04-07 09:19:56,742 | INFO | 
+✓ Train trials: 3169
+2026-04-07 09:19:56,742 | INFO | ✓ Val trials:   711
+2026-04-07 09:19:56,742 | INFO | ✓ Test trials:  651
+
+2026-04-07 09:19:56,742 | INFO | 
+================================================================================
+2026-04-07 09:19:56,743 | INFO | PHASE 2: DATASET INITIALIZATION
+2026-04-07 09:19:56,743 | INFO | ================================================================================
+
+2026-04-07 09:19:56,743 | INFO | Creating datasets (this may take time if caching)...
+2026-04-07 09:19:56,743 | INFO | Initializing dataset with 3169 trials, cache=False
+2026-04-07 09:20:04,330 | INFO | Fitting scalers on training data...
+2026-04-07 09:20:07,053 | INFO |    ✓ eeg_features: fitted (mean≈0, std≈1 after transform)
+2026-04-07 09:20:10,028 | INFO |    ✓ facial_features: fitted (mean≈0, std≈1 after transform)
+2026-04-07 09:20:12,637 | INFO |    ✓ pupil_features: fitted (mean≈0, std≈1 after transform)
+2026-04-07 09:20:15,056 | INFO |    ✓ cursor_features: fitted (mean≈0, std≈1 after transform)
+2026-04-07 09:20:17,500 | INFO |    ✓ gsr_features: fitted (mean≈0, std≈1 after transform)
+2026-04-07 09:20:17,501 | INFO | Initializing dataset with 711 trials, cache=False
+2026-04-07 09:20:19,340 | INFO | Initializing dataset with 651 trials, cache=False
+2026-04-07 09:20:20,879 | INFO | PHASE 3: BASELINE MODEL EVALUATION
+
+2026-04-07 09:20:23,333 | INFO | Baseline R²: 0.000000, MAE: 0.333282
+2026-04-07 09:20:23,333 | INFO | 
+================================================================================
+2026-04-07 09:20:23,333 | INFO | PHASE 4: TRAINING MULTIMODAL MODEL
+2026-04-07 09:20:23,333 | INFO | ================================================================================
+
+2026-04-07 09:20:23,451 | INFO | ✓ Model initialized on cuda
+2026-04-07 09:20:23,452 | INFO |    Parameters: 13,545,922
+
+2026-04-07 09:20:23,452 | INFO | 
+================================================================================
+2026-04-07 09:20:23,452 | INFO | 🚀 STARTING TRAINING: GHCMA
+2026-04-07 09:20:23,452 | INFO | ================================================================================
+
+2026-04-07 09:20:36,935 | INFO | Epoch   1 | Train Loss: 0.072872 | Val Loss: 0.122882 | Val R²: 0.222397 | Val MAE: 0.293529
+2026-04-07 09:20:37,475 | INFO |    ✓ New best model saved (R²: 0.222397)
+2026-04-07 09:20:49,193 | INFO | Epoch   2 | Train Loss: 0.014722 | Val Loss: 0.032144 | Val R²: 0.785068 | Val MAE: 0.148805
+2026-04-07 09:20:49,461 | INFO |    ✓ New best model saved (R²: 0.785068)
+2026-04-07 09:21:01,265 | INFO | Epoch   3 | Train Loss: 0.008906 | Val Loss: 0.013609 | Val R²: 0.906723 | Val MAE: 0.102726
+2026-04-07 09:21:01,584 | INFO |    ✓ New best model saved (R²: 0.906723)
+2026-04-07 09:21:14,118 | INFO | Epoch   4 | Train Loss: 0.006903 | Val Loss: 0.014999 | Val R²: 0.893783 | Val MAE: 0.103668
+2026-04-07 09:21:26,717 | INFO | Epoch   5 | Train Loss: 0.005555 | Val Loss: 0.013290 | Val R²: 0.905528 | Val MAE: 0.096599
+2026-04-07 09:21:27,240 | INFO |    ✓ New best model saved (R²: 0.905528)
+2026-04-07 09:21:39,455 | INFO | Epoch   6 | Train Loss: 0.004651 | Val Loss: 0.012700 | Val R²: 0.911487 | Val MAE: 0.091118
+2026-04-07 09:21:39,734 | INFO |    ✓ New best model saved (R²: 0.911487)
+2026-04-07 09:21:51,993 | INFO | Epoch   7 | Train Loss: 0.003446 | Val Loss: 0.010121 | Val R²: 0.932616 | Val MAE: 0.083717
+2026-04-07 09:21:52,217 | INFO |    ✓ New best model saved (R²: 0.932616)
+2026-04-07 09:22:04,777 | INFO | Epoch   8 | Train Loss: 0.003951 | Val Loss: 0.010418 | Val R²: 0.929747 | Val MAE: 0.082906
+2026-04-07 09:22:17,582 | INFO | Epoch   9 | Train Loss: 0.003378 | Val Loss: 0.010671 | Val R²: 0.924106 | Val MAE: 0.084030
+2026-04-07 09:22:30,075 | INFO | Epoch  10 | Train Loss: 0.002990 | Val Loss: 0.009164 | Val R²: 0.939966 | Val MAE: 0.074941
+2026-04-07 09:22:30,349 | INFO |    ✓ New best model saved (R²: 0.939966)
+2026-04-07 09:22:42,237 | INFO | Epoch  11 | Train Loss: 0.002760 | Val Loss: 0.008246 | Val R²: 0.942115 | Val MAE: 0.074889
+2026-04-07 09:22:42,422 | INFO |    ✓ New best model saved (R²: 0.942115)
+2026-04-07 09:22:54,594 | INFO | Epoch  12 | Train Loss: 0.002486 | Val Loss: 0.007407 | Val R²: 0.947273 | Val MAE: 0.067657
+2026-04-07 09:22:54,931 | INFO |    ✓ New best model saved (R²: 0.947273)
+2026-04-07 09:23:08,158 | INFO | Epoch  13 | Train Loss: 0.002812 | Val Loss: 0.008141 | Val R²: 0.948055 | Val MAE: 0.069678
+2026-04-07 09:23:20,696 | INFO | Epoch  14 | Train Loss: 0.002229 | Val Loss: 0.006835 | Val R²: 0.955403 | Val MAE: 0.066832
+2026-04-07 09:23:20,898 | INFO |    ✓ New best model saved (R²: 0.955403)
+2026-04-07 09:23:33,422 | INFO | Epoch  15 | Train Loss: 0.001746 | Val Loss: 0.006789 | Val R²: 0.953298 | Val MAE: 0.066326
+2026-04-07 09:23:33,892 | INFO |    ✓ New best model saved (R²: 0.953298)

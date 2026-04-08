@@ -1,0 +1,31 @@
+# Large dataset - host on HuggingFace/Kaggle/Zenodo
+data/
+
+# Trained model weights - host on HuggingFace Hub or Zenodo
+models/
+
+# Scratch/duplicate files
+otherfiles/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
